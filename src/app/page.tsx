@@ -110,7 +110,7 @@ export default function LandingPage() {
           textboxLayout="default"
           useInvertedBackground={false}
           imagePosition="right"
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Af00WU922c95oEM6v4qO70tmXL/a-modern-ai-automation-dashboard-interfa-1772968245831-897b5f33.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Af00WU922c95oEM6v4qO70tmXL/a-modern-ai-automation-dashboard-interfa-1772968245831-897b5f33.png?_wi=1"
           imageAlt="A modern AI automation dashboard interface"
           mediaAnimation="slide-up"
           bulletPoints={[
@@ -290,7 +290,7 @@ export default function LandingPage() {
             required: false
           }}
           useInvertedBackground={false}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Af00WU922c95oEM6v4qO70tmXL/a-modern-ai-automation-dashboard-interfa-1772968245831-897b5f33.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Af00WU922c95oEM6v4qO70tmXL/a-modern-ai-automation-dashboard-interfa-1772968245831-897b5f33.png?_wi=2"
           imageAlt="AI automation dashboard"
           mediaAnimation="slide-up"
           mediaPosition="right"
